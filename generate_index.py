@@ -3,7 +3,7 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
-GITHUB_USER = "wellingtonsuporte@gmail.com"
+GITHUB_USER = "wellingtonsuporte"
 REPOSITORY = "azure-architecture-icons"
 BRANCH = "main"
 
